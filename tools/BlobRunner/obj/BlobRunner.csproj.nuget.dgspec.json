@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/klintan/ai-utveckling/tools/BlobRunner/BlobRunner.csproj": {}
+  },
+  "projects": {
+    "/Users/klintan/ai-utveckling/src/GitStorage/GitStorage.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/klintan/ai-utveckling/src/GitStorage/GitStorage.csproj",
+        "projectName": "GitStorage",
+        "projectPath": "/Users/klintan/ai-utveckling/src/GitStorage/GitStorage.csproj",
+        "packagesPath": "/Users/klintan/.nuget/packages/",
+        "outputPath": "/Users/klintan/ai-utveckling/src/GitStorage/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/klintan/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.IO.Compression": {
+              "target": "Package",
+              "version": "[4.3.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/klintan/ai-utveckling/tools/BlobRunner/BlobRunner.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/klintan/ai-utveckling/tools/BlobRunner/BlobRunner.csproj",
+        "projectName": "BlobRunner",
+        "projectPath": "/Users/klintan/ai-utveckling/tools/BlobRunner/BlobRunner.csproj",
+        "packagesPath": "/Users/klintan/.nuget/packages/",
+        "outputPath": "/Users/klintan/ai-utveckling/tools/BlobRunner/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/klintan/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/klintan/ai-utveckling/src/GitStorage/GitStorage.csproj": {
+                "projectPath": "/Users/klintan/ai-utveckling/src/GitStorage/GitStorage.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.414/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

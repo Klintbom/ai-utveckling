@@ -1,0 +1,11 @@
+/Users/klintan/ai-utveckling/src/GitStorage/bin/Debug/net8.0/GitStorage.deps.json
+/Users/klintan/ai-utveckling/src/GitStorage/bin/Debug/net8.0/GitStorage.dll
+/Users/klintan/ai-utveckling/src/GitStorage/bin/Debug/net8.0/GitStorage.pdb
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/GitStorage.GeneratedMSBuildEditorConfig.editorconfig
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/GitStorage.AssemblyInfoInputs.cache
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/GitStorage.AssemblyInfo.cs
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/GitStorage.csproj.CoreCompileInputs.cache
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/GitStorage.dll
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/refint/GitStorage.dll
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/GitStorage.pdb
+/Users/klintan/ai-utveckling/src/GitStorage/obj/Debug/net8.0/ref/GitStorage.dll
